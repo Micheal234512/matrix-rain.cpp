@@ -1,0 +1,2 @@
+CompileFlags:
+  Add: [-DUNICODE, -D_UNICODE, -std=c++17]
